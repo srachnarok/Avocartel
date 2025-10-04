@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> Blog - Avocartel </title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" type="image/x-icon" href="images/marchiorosso.png">
+    <meta name="keywords" content="blog"/>
+    <meta name="author" content="Letizia Luraghi"/>
+    <link rel="stylesheet" type="text/css" href="blog.css" title="default" />
+    <!--foglio di stile per l'area personale-->
+    <link rel="stylesheet" href="cerca.css" /> 
+    <!--codice javascript per l'area personale-->
+    <script src="areapersonale.js"></script>
+    </head>
+
+<body>
+
+<!--banner-->
+<div class="banner">
+    <div class="logo"> 
+      <a href="about.html" target="_blank"> 
+        <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/c15b6aaf15dca5fb63fc6de8d9704f34c00a61823835d50905ee405447d2d562?" style=" aspect-ratio: 1.16; object-fit: contain; object-position: left; width: 59px; overflow: hidden; max-width: 100%;"> </a> 
+    </div>
+
+    <div class="collegamenti">
+      <div class="about"> <a href="about.html"> ABOUT </a> </div> 
+      <div class="bilancia"> <a href="bilancia.html"> BILANCIA </a> </div>
+      <div class="premi"> <a href=premi.html> PREMI </a> </div>
+      <div class="blog"> <a href=blog.html> BLOG</a> </div>
+      <div class="oltre"> <a href="oltre.html"> OLTRE </a> </div>
+      <div class="contatti"> <a href="contatti.html"> CONTATTI </a> </div>  
+    </div>
+   
+    <div class="bottoni">
+      <!--area personale-->
+      <div class="but1_areapersonale">
+        <button onclick="mostraOverlay()" class="but1_areapersonale"> 
+        </button>
+      </div>
+
+      <div id="overlay"> 
+        <div class="modal-container" id="modal-container"> 
+            <div class="modal active" class="modal" id="modal"> 
+              <!-- la funzione nascondereOverlay è stata attribuita all’evento onclick del bottone con la x della newsletter -->
+              <button onclick="nascondereOverlay()"data-close-button class="close-btn" id="close">&times;</button>
+                    <div class="modal-content">
+                        <form action="areapersonale.html">
+                            <input type="text" placeholder="Cerca">
+                            <button class="accedi"></button>
+                          </form>
+                    </div>
+            </div>
+        </div>
+      </div> 
+    </div>
+  
+</div>
+
+<!--contenuto-->
+<div class="div">
+  <div class="div-2">
+    <img
+      loading="lazy"
+      srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/57b3ae30537e7009ea6e7c9832d725392511823be5acf9078aa7d870af6693a9?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+      class="forchettone"
+    />
+    <div class="titolo">Blog</div>
+    <div class="testo">
+      Qualcuno ha l’acquolina in bocca?
+      <br />
+      Scopri i nostri articoli su come adottare uno stile di vita sano in
+      compagnia dell’avocado Avocartel!
+      <br />
+      Nel nostro blog troverai diverse ricette, consigli su come preparare
+      un’ottima salsa, un toast croccante o un gustoso guacamole.
+      <br />
+      Oltre a deliziosi approcci culinari con ricette innovative, esploreremo le
+      implicazioni della produzione di questo frutto. Scoprirete articoli che
+      vanno oltre la superficie verde e cremosa, svelando i lati meno conosciuti
+      e affrontando i temi legati alla sostenibilità, all'impatto ambientale e
+      alle sfide sociali legate alla sua produzione. Preparatevi a esplorare il
+      mondo dell'avocado come non l'avete mai visto prima!
+      <br />
+    </div>
+  </div>
+</div>
+
+<!--ricette-->
+<div class="div_ricette">
+    <div class="title">Ricette</div>
+  </div>
+  
+<div class="ricette_procedimento">
+  <!--guacamole-->
+  <div class="struttura">
+    <div class="sotto-struttura">
+      <img
+        loading="lazy"
+        srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/a60320c24ca02fb275bb1880ccbdeb3beaf512357e8d55f76e09a9c31b588b0f?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+        class="guacamole"
+      /> 
+      <div class="stelle">
+        <img
+          loading="lazy"
+          src="https://cdn.builder.io/api/v1/image/assets/TEMP/787fcfc84f1516b1737c837603880d94b7cd38a48033e008ca1120f5d4993ce0?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="stella_1"
+        />
+      </div>
+      <a href="guacamole.html" > <div class="nome_ricetta"> Guacamole: l'unica ricetta messicana originale </div> </a>
+      <div class="tempo"> 15 min | facile </div>
+    </div>
+  </div> 
+
+  <!--gamberi e avocado-->
+  <div class="struttura">
+    <div class="sotto-struttura">
+      <img
+        loading="lazy"
+        srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/2a8ccc59f3611cc9694005c7b3170911fb3dcaafc0d7ca0a5e971dc1a042baa8?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+        class="gamberi"
+      />
+      <div class="stelle">
+        <img
+          loading="lazy"
+          src="https://cdn.builder.io/api/v1/image/assets/TEMP/787fcfc84f1516b1737c837603880d94b7cd38a48033e008ca1120f5d4993ce0?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="stella_1"
+        />
+        <img
+          loading="lazy"
+          src="https://cdn.builder.io/api/v1/image/assets/TEMP/0c09909e8b69c41e1a93bc5876252da1b1e8c7c52b925bb87194289a9e97daa6?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="stella_2"
+        />
+      </div>
+      <a href="gamberi.html"> <div class="nome_ricetta"> Gamberi con salsa di avocado e lime: l’antipasto più gustoso e veloce </div> </a>
+      <div class="tempo"> 15 min | media </div>
+    </div> 
+  </div> 
+
+  <!--maionese di avocado-->
+  <div class="struttura">
+    <div class="sotto-struttura">
+      <img
+        loading="lazy"
+        srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/f0ba98c64cde69da028f9ce775b9071fa9a8f4466a552b742a2be361a969788d?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+        class="maionese"
+      /> 
+      <div class="stelle">
+        <img
+          loading="lazy"
+          src="https://cdn.builder.io/api/v1/image/assets/TEMP/787fcfc84f1516b1737c837603880d94b7cd38a48033e008ca1120f5d4993ce0?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="stella_1"
+        />
+        <img
+          loading="lazy"
+          src="https://cdn.builder.io/api/v1/image/assets/TEMP/0c09909e8b69c41e1a93bc5876252da1b1e8c7c52b925bb87194289a9e97daa6?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="stella_2"
+        />
+        <img
+        loading="lazy"
+        src="https://cdn.builder.io/api/v1/image/assets/TEMP/21c67c0b35f1c27bc2903411ab03ab423ff9d0805aa2e930696ba2870a2a9e22?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+        class="stella_3"
+      />
+      </div>
+      <a href="maionese.html"> <div class="nome_ricetta"> Maionese di avocado: una salsa deliziona e fragrante </div> </a>
+      <div class="tempo"> 20 min | difficile </div>
+    </div> 
+  </div>
+</div>
+
+<!--banner-->
+<div class="video">
+  <img src="images/banner_blog_2.gif">
+</div>
+
+<!--articoli-->
+<div class="div_ricette">
+  <div class="title">Articoli</div>
+</div>
+
+<div class="ricette_procedimento">
+<!--articolo 1-->
+<div class="struttura">
+  <div class="sotto-struttura">
+    <img
+      loading="lazy"
+      srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/65fd340e10ecef4ff3ed65d54fd3a8f7cae3367f9fccea0aff1df06880e261db?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+      class="guacamole"
+    /> 
+    <a href="1_articolo.html" target="_blank"> <div class="nome_ricetta"> Il superfood più alla moda dell'ultimo secolo </div> </a>
+    <div class="tempo"> Giu 2023 | 7 min di lettura </div>
+  </div>
+</div> 
+
+<!--articolo 2-->
+<div class="struttura">
+  <div class="sotto-struttura">
+    <img
+      loading="lazy"
+      srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/de86b1d3e27b0f381ac3ee4e2b3e2cc1d14e101521c831f6b28dca87e8d2ae12?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+      class="gamberi"
+    />
+    <a href="2_articolo.html" target="_blank"> <div class="nome_ricetta"> I benefici dell'avocado non solo per gli sportivi </div> </a>
+    <div class="tempo"> Feb 2023 | 10 min di lettura </div>
+  </div> 
+</div> 
+
+<!--articolo 3-->
+<div class="struttura">
+  <div class="sotto-struttura">
+    <img
+      loading="lazy"
+      srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/abb3b8491d6218259f74e7a87cf1eb7f70c6d5e32f7417c89a8048224b9dfecd?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+      class="maionese"
+    /> 
+    <a href= "3_articolo.html" target="blank"> <div class="nome_ricetta"> Le proprietà dell'avocado su pelle e capelli </div> </a>
+    <div class="tempo"> Giu 2020 | 5 min di lettura </div>
+  </div> 
+</div>
+</div>
+
+<!--footer-->
+<div class="footer">
+    <div class="cookies"> <a href="cookie_policy.html"> COOKIES </a> </div>
+    <div class="privacy_policy"> <a href="privacy_policy.html"> PRIVACY POLICY </a> </div>
+    <div class="condizioni"> <a href="condizioni.html"> CONDIZIONI D’USO</a> 
+      <nav class="social">
+        <ul>
+            <li> <a href="..." target="_blank"> <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/ee1e235ae5c2a8648b3910e360681243d2f19dd061e0e612a73fd19f1b8e79a9?" alt="tiktok" height="40px" width="40px"> </a> </li> 
+            <li> <a href="https://www.instagram.com/avocartel_shop/" target="_blank"> <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/9842b4f35005d088ef3d15859f820a844454bc150fb4d453806addb6a13718e9?" alt="instagram"  height="40px" width="40px"> </a> </li>
+        </ul> 
+    </nav>
+    </div>
+  
+  </div>    
+
+</body>
+
+</html>

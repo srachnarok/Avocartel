@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> Maionese di avocado - Avocartel </title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" type="image/x-icon" href="images/marchiorosso.png">
+    <meta name="keywords" content="blog"/>
+    <meta name="author" content="Letizia Luraghi"/>
+    <link rel="stylesheet" type="text/css" href="maionese.css" title="default" />
+    <!--foglio di stile per l'area personale-->
+    <link rel="stylesheet" href="cerca.css" /> 
+    <!--codice javascript per l'area personale-->
+    <script src="areapersonale.js"></script>
+    </head>
+
+<body>
+
+<!--banner-->
+<div class="banner">
+    <div class="logo"> 
+      <a href="about.html" target="_blank"> 
+        <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/c15b6aaf15dca5fb63fc6de8d9704f34c00a61823835d50905ee405447d2d562?" style=" aspect-ratio: 1.16; object-fit: contain; object-position: left; width: 59px; overflow: hidden; max-width: 100%;"> </a> 
+    </div>
+
+    <div class="collegamenti">
+      <div class="about"> <a href="about.html"> ABOUT </a> </div> 
+      <div class="bilancia"> <a href="bilancia.html"> BILANCIA </a> </div>
+      <div class="premi"> <a href=premi.html> PREMI </a> </div>
+      <div class="blog"> <a href=blog.html> BLOG</a> </div>
+      <div class="oltre"> <a href="oltre.html"> OLTRE </a> </div>
+      <div class="contatti"> <a href="contatti.html"> CONTATTI </a> </div>  
+    </div>
+   
+    <div class="bottoni">
+      <!--area personale-->
+      <div class="but1_areapersonale">
+        <button onclick="mostraOverlay()" class="but1_areapersonale"> 
+        </button>
+      </div>
+
+      <div id="overlay"> 
+        <div class="modal-container" id="modal-container"> 
+            <div class="modal active" class="modal" id="modal"> 
+              <!-- la funzione nascondereOverlay è stata attribuita all’evento onclick del bottone con la x della newsletter -->
+              <button onclick="nascondereOverlay()"data-close-button class="close-btn" id="close">&times;</button>
+                    <div class="modal-content">
+                        <form action="areapersonale.html">
+                            <input type="text" placeholder="Cerca">
+                            <button class="accedi"></button>
+                          </form>
+                    </div>
+            </div>
+        </div>
+      </div> 
+    </div>
+  
+</div>
+
+<!--contenuto-->
+<div>
+    <div class="introduzione">
+      <div class="column">
+        <img
+          loading="lazy"
+          srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/21e09856cf5024029510fadbfe078b62aede5c5e9d834e00519b46dd9112e97b?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+          class="guacamole"
+        />
+      </div>
+      <div class="column-2">
+        <div class="introduzione_2">
+          <div class="informazioni_gen">
+            <div class="titolo">Maionese di avocado</div>
+            <div class="generalità">
+              <div class="numero">N°3</div>
+              <div class="testo">
+                <span style="color: rgba(38, 107, 47, 1)">DIFFICOLTÁ</span> 
+                <span style="color: rgba(232, 70, 22, 1)">DIFFICILE</span>
+                <span style="color: rgba(38, 107, 47, 1)">| TEMPO</span>
+                <span style="color: rgba(231, 69, 22, 1)">20</span>
+                <span style="color: rgba(232, 70, 22, 1)">MIN</span>
+              </div>
+              <img
+                loading="lazy"
+                src="https://cdn.builder.io/api/v1/image/assets/TEMP/9cbb1683054f4d0d1b9cef99ab170a66c23cace4dda9fe8310590bdc54154d6a?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"
+                class="condividi"
+              />
+            </div>
+          </div>
+          <div class="ingredienti">
+            <div class="titoletto">Ingredienti per 6 porzioni</div>
+            <div class="lista">
+              <div class="introduzione">
+                <div class="column-3">
+                  <div class="lista_1">
+                    <span style="color: rgba(38, 107, 47, 1)">Latte di riso</span>
+                    <span style="color: rgba(232, 70, 22, 1)">
+                      50g
+                      <br />
+                    </span>
+                    <span style="color: rgba(38, 107, 47, 1)">
+                      Avocado 
+                    </span>
+                    <span style="color: rgba(232, 70, 22, 1)">
+                      1
+                      <br />
+                    </span>
+                    <span style="color: rgba(38, 107, 47, 1)">
+                      Sale fino
+                    </span>
+                    <span style="color: rgba(232, 69, 23, 1)">un pizzico</span>
+                  </div>
+                </div>
+                <div class="column-7">
+                  <div class="lista_2">
+                    <span style="color: rgba(38, 107, 47, 1)">
+                      Olio di sesamo
+                    </span>
+                    <span style="color: rgba(231, 66, 24, 1)">100 gr</span>
+                    <br />
+                    <span style="color: rgba(38, 107, 47, 1)">Succo di lime</span>
+                    <span style="color: rgba(232, 70, 22, 1)">
+                      15g
+                      <br />
+                    </span>
+                    <span style="color: rgba(38, 107, 47, 1)">Tabasco</span>
+                    <span style="color: rgba(232, 69, 23, 1)">2g</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!--procedimento-->
+<header class="main-container">
+  <header class="header">
+
+<!--Prima colonna-->
+    <header class="column-4">
+    <header class="preparazione_titolo">Preparazione</header>
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5"> 1. Tagliate a metà il vostro avocado.</header>
+      </header>
+
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5"> 4. Tagliate la polpa a dadini, in modo da ricavarne 260 gr.</header>
+      </header>
+
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">7. Aggiungete l’olio di sesamo, un pizzico di sale e il latte di riso. </header>
+      </header>
+    </header>
+
+<!--Seconda colonna-->
+    <header class="column-5">
+      <header class="preparazione_titolo_2">Preparazione</header>
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">2. Asportate il nocciolo.</header>
+      </header>
+
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">5. Nel frattempo, spremete il lime per ricavarne il succo.</header>
+      </header>
+
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">8. Frullate accuratamente per ottenere una salsa perfettamente liscia.</header>
+      </header>
+    </header>
+
+<!--Terza colonna-->
+    <header class="column-6">
+      <header class="preparazione_titolo_2">Preparazione</header>
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">3. Rimuovete la buccia.</header>
+      </header>
+
+      <header class="div-4">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">6. Versatelo insieme all’avocado nel bicchiere del mixer a immersione.</header>
+      </header>
+
+      <header class="div-3">
+        <img loading="lazy" srcset="https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=100 100w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=200 200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=400 400w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=800 800w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1200 1200w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=1600 1600w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&width=2000 2000w, https://cdn.builder.io/api/v1/image/assets/TEMP/1056a7e214f9cc3329282d727b5e8036ac063d944e4c0579f23e8e1167e89456?apiKey=e6ee02dbd8cf4f048a759491ecff9f56&"class="img" />
+        <header class="div-5">9. Unite quindi il tabasco, regolando il grado di piccantezza a vostro gusto, mescolate bene e la vostra maionese di avocado sarà pronta per essere gustata!</header>
+      </header>
+    </header>
+    
+  </header>
+</header>
+
+<header class="main-container_2">
+  <header class="conservazione_titolo">Conservazione</header>
+  <div class="testo_2"> Potete conservare la finta maionese di avocado chiusa in un vasetto a chiusura ermetica, in frigo per 3-4 giorni. Potete anche congelarla, se avete utilizzato solo ingredienti freschi. </div>
+
+  <header class="conservazione_titolo">Consigli</header>
+  <div class="testo_2"> Se non avete a disposizione l’olio di sesamo, o semplicemente preferite un tocco più mediterraneo, sostituitelo con la stessa quantità di olio extravergine! Anche il latte di riso si può sostituire all’occorrenza con un buon latte di soia. Se desiderate rendere più agrodolce la vostra finta maionese, aggiungete invece qualche goccia di sciroppo d’acero o di agave.</div>
+</header>
+
+<!--footer-->
+<div class="footer">
+    <div class="cookies"> <a href="cookie_policy.html"> COOKIES </a> </div>
+    <div class="privacy_policy"> <a href="privacy_policy.html"> PRIVACY POLICY </a> </div>
+    <div class="condizioni"> <a href="condizioni.html"> CONDIZIONI D’USO</a> </div>
+
+    <nav class="social">
+        <ul>
+            <li> <a href="https://www.instagram.com/avocartel_shop/" target="_blank"> <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/9842b4f35005d088ef3d15859f820a844454bc150fb4d453806addb6a13718e9?" alt="instagram"  height="40px" width="40px"> </a> </li>
+        </ul> 
+    </nav>  
+  </div>    
+
+</body>
+
+</html>

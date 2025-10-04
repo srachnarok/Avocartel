@@ -1,0 +1,445 @@
+/*ELEMENTI PRINCIPALI*/
+body {
+  background-color: #ffffff;
+  font-family:  Gabarito, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  font-size: 20px;
+  overflow-x: hidden;
+  width: fit-content;
+}
+
+a:link, a:visited {
+  color: rgb(255, 255, 255);
+  text-decoration: none; /*eliminazione della sottolineatura*/
+}
+
+a:hover, a:active{
+  color: rgb(255, 255, 255);
+  text-decoration: underline;
+  transition: 0.5s;
+}
+
+/*banner*/
+.banner {
+  background-color: #e84616;
+  display: flex;
+  width: 100vw;
+  justify-content: space-between;
+  gap: 5%;
+  padding: 11px 74px;
+}
+@media screen and (max-width: 1270px) {
+  .banner {
+    width: fit-content;
+    display: flex;
+    width: 100vw;
+    flex-wrap: nowrap;
+  }
+}
+
+.logo {
+  object-position: center;
+  object-fit: contain; 
+  width: 59px; 
+  max-width: 100%;
+  margin: auto 0;
+}
+@media (max-width: 1270px) {
+  .logo {
+    flex-wrap: nowrap;
+    justify-content: center;
+    vertical-align: center;
+  }
+}
+
+.collegamenti {
+  align-self: center;
+  display: flex;
+  justify-content: center;
+  gap: 20%;
+}
+@media (max-width: 1270px) {
+  .collegamenti {
+    flex-wrap: wrap;
+  }
+}
+.about {
+  color: #fff;
+  text-align: center;
+  white-space: wrap;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+@media (max-width: 991px) {
+  .about {
+    white-space: initial;
+  }
+}
+.bilancia {
+  color: #fff;
+  text-align: center;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+.premi {
+  color: #fff;
+  text-align: center;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+.blog {
+  color: #fff;
+  text-align: center;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+.oltre {
+  color: #fff;
+  text-align: center;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+.contatti {
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  font: 500 20px/30px Gabarito, sans-serif;
+}
+
+.bottoni {
+object-position: right;
+display: flex;
+justify-content: space-between;
+gap: 30px;
+margin: auto 0;
+}
+
+@media (max-width: 1270px) {
+  .bottoni {
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+}
+
+.but1_areapersonale {
+background-image: url(images/cerca-01-01.png);
+background-color: #e84616;
+border: 1px #e84616;
+outline: none;
+justify-content: space-between;
+display: flex;
+gap: 20px;
+margin: auto 0;
+width: 40px;
+height: 40px;
+cursor: pointer;
+}
+
+/*footer*/
+.footer {
+background-color: rgb(232, 70, 22);
+display: flex;
+width: 100vw;
+flex-direction: column;
+padding: 11px 74px;
+}
+@media (max-width: 1270px) {
+.footer {
+  padding: 0 20px;
+  width: fit-content;
+  display: flex;
+  width: 100vw;
+  flex-wrap: nowrap;
+}
+}
+
+.cookies {
+color: #fff;
+white-space: nowrap;
+font: 500 20px/30px Gabarito, sans-serif;
+margin-top: 28px;
+}
+@media (max-width: 1270px) {
+.cookies {
+  max-width: 100%;
+  white-space: initial;
+}
+}
+.privacy_policy {
+color: #fff;
+margin-top: 28px;
+white-space: nowrap;
+font: 500 20px/30px Gabarito, sans-serif;
+}
+@media (max-width: 1270px) {
+.privacy_policy {
+  max-width: 100%;
+  white-space: initial;
+}
+}
+.condizioni {
+color: #fff;
+margin-top: 28px;
+margin-bottom: 38px;
+white-space: nowrap;
+font: 500 20px/30px Gabarito, sans-serif;
+}
+@media (max-width: 1270px) {
+.condizioni {
+  max-width: 100%;
+  white-space: initial;
+}
+}
+.nav {
+  height: 40px;
+  max-width: 100%;
+  display: flex;
+  text-align: right;
+}
+.social ul {
+  height: 40px;
+  max-width: 100%;
+  text-align: right;
+} 
+.social ul li {
+  list-style-type: none;
+  text-decoration: none;
+  display: inline-block;
+  padding-left: 5px;
+  padding-right: 40px;
+  text-align: right;
+}
+
+/*BLOG*/
+.div {
+background-color: #266b2f;
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+
+.div-2 {
+display: flex;
+flex-direction: column;
+overflow: hidden;
+position: relative;
+min-height: 850px;
+width: 100%;
+align-items: start;
+padding: 0px 80px 0px 72px;
+}
+@media (max-width: 991px) {
+.div-2 {
+    max-width: 100%;
+    padding: 0 20px;
+}
+}
+.forchettone {
+display: flex;
+position: absolute;
+inset: 0;
+height: 150%;
+width: 150%;
+object-fit: contain;
+object-position: 100px -100px;
+}
+
+@media screen and (max-width: 1270px) {
+  .forchettone {
+    max-width: 80%;
+}
+}
+  
+.titolo {
+color: #ccd735;
+margin-top: 100px;
+width: 746px;
+max-width: 100%;
+font: 800 125px/113px Gabarito, sans-serif;
+}
+@media (max-width: 991px) {
+.titolo {
+    font-size: 100px;
+    margin-top: 40px;
+    margin-left: 1%;
+}
+}
+.testo {
+color: #cbd636;
+max-width: 429px;
+margin: 100px 0 60px;
+font: 400 20px/24px Gabarito, sans-serif;
+}
+@media (max-width: 991px) {
+.testo {
+    max-width: 20%;
+    margin: 40px 0;
+    margin-left: 1%;
+}
+}
+
+/*RICETTE*/
+.div_ricette {
+  display: flex;
+  width: 100vh;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.title {
+  color: #266b2f;
+  align-self: stretch;
+  margin-top: 60px;
+  margin-left: 60px;
+  font: 800 100px/90px Gabarito, sans-serif;
+}
+@media (max-width: 991px) {
+  .title {
+    max-width: 100%;
+    font-size: 40px;
+    line-height: 40px;
+    margin-top: 40px;
+  }
+}
+.ricette_procedimento {
+  display: flex;
+  margin-top: 88px;
+  justify-content: space-between;
+  max-width: 100vw;
+  gap: 20px;
+  padding: 0 20px;
+  padding-bottom: 50px;
+}
+@media (max-width: 991px) {
+  .ricette_procedimento {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+  }
+}
+.guacamole {
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  overflow: hidden;
+  flex-grow: 1;
+  flex-basis: 0%;
+}
+@media (max-width: 991px) {
+  .guacamole {
+    max-width: 100%;
+  }
+}
+
+.struttura {
+  display: flex;
+  flex-grow: 1;
+  flex-basis: 0%;
+  justify-content: center;
+  margin-left: 40px;
+  margin-right: 80px;
+  text-decoration: none;
+}
+
+.struttura :hover {
+  background-color: #cbd636;
+  transition: 0.5s;
+} 
+@media (max-width: 991px) {
+  .struttura {
+    max-width: 100%;
+  }
+}
+
+.sotto-struttura {
+  border-radius: 15px;
+  border: 5px solid #266b2f;
+  display: flex;
+  flex-direction: column;
+  padding: 0 21px 29px;
+}
+
+@media (max-width: 991px) {
+  .sotto-struttura {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+}
+
+.gamberi {
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  overflow: hidden;
+  margin-top: 30px;
+  flex-grow: 1;
+  flex-basis: 0%;
+}
+.stelle {
+  align-self: start;
+  display: flex;
+  margin-top: 20px;
+  max-width: 100%;
+  gap: 8px;
+}
+.stella_1 {
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  fill: #ffe500;
+  overflow: hidden;
+  flex: 1;
+}
+.stella_2 {
+  aspect-ratio: 0.96;
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  fill: #ffe500;
+  overflow: hidden;
+  flex: 1;
+}
+.stella_3 {
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  fill: #ffe500;
+  overflow: hidden;
+  flex: 1;
+}
+
+.nome_ricetta {
+  color: #266b2f;
+  align-self: stretch;
+  margin-top: 18px;
+  font: 600 32px/38px Gabarito, sans-serif;
+}
+
+.nome_ricetta a:hover {
+  text-decoration: none;
+  background-color:#ccd735;
+  transition: 0.5s;
+}
+
+.tempo {
+  color: #e84616;
+  align-self: stretch;
+  margin-top: 22px;
+  font: 400 24px/29px Gabarito, sans-serif;
+}
+
+.maionese {
+  aspect-ratio: 1.09;
+  object-fit: contain;
+  object-position: center;
+  margin-top: 30px;
+  width: 100%;
+  overflow: hidden;
+  align-self: stretch;
+}
+
+/*VIDEO*/
+.video {
+  display: flex;
+  height: 300px;
+  margin-top: 70px;
+  margin-bottom: 40px;
+}

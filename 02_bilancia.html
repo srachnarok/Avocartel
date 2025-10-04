@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> Bilancia - Avocartel </title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" type="image/x-icon" href="images/marchiorosso.png">
+    <meta name="keywords" content="avocartel"/>
+    <meta name="author" content="Letizia Luraghi"/>
+    <link rel="stylesheet" type="text/css" href="02_bilancia.css" title="default" />
+    <!--foglio di stile per la ricerca-->
+    <link rel="stylesheet" href="00_cerca.css" /> 
+    <!--codice javascript per la ricerca-->
+    <script src="00_cerca.js"></script>
+    </head>
+
+<header>
+<!--banner-->
+<div class="banner">
+  <div class="logo"> 
+  <a href="01_homepage.html"> 
+      <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/c15b6aaf15dca5fb63fc6de8d9704f34c00a61823835d50905ee405447d2d562?" style=" aspect-ratio: 1.16; object-fit: contain; object-position: left; width: 59px; overflow: hidden; max-width: 100%;"> </a> 
+  </div>
+
+  <div class="collegamenti">
+  <div class="bilancia"> <a href="02_bilancia.html"> LIBRE </a> </div> 
+  <div class="contest"> <a href="03_premi.html"> CONTEST </a> </div>
+  <div class="blog"> <a href=04_blog.html> BLOG </a> </div>
+  <div class="oltre"> <a href="05_oltre.html"> OLTRE </a> </div>
+  <div class="contatti"> <a href="06_about.html"> ABOUT </a> </div>  
+  </div>
+  
+  <div class="bottoni">
+  <!--area personale-->
+  <div class="but1_areapersonale">
+      <button onclick="mostraOverlay()" class="but1_areapersonale"> 
+      </button>
+  </div>
+
+  <div id="overlay"> 
+      <div class="modal-container" id="modal-container"> 
+          <div class="modal active" class="modal" id="modal"> 
+          <!-- la funzione nascondereOverlay è stata attribuita all’evento onclick del bottone con la x della newsletter -->
+          <button onclick="nascondereOverlay()"data-close-button class="close-btn" id="close">&times;</button>
+                  <div class="modal-content">
+                      <form action="areapersonale.html">
+                          <input type="text" placeholder="Cerca">
+                          <button class="accedi"></button>
+                      </form>
+                  </div>
+          </div>
+      </div>
+  </div> 
+  </div>
+</div>
+</header>
+
+
+<body>
+<!--contenuto-->
+<div class="prima_pagina">
+  <div class="primo_sottogruppo">
+    <div class="secondo_sottogruppo">
+      <div class="column">
+        <img
+          loading="lazy"
+          src="images/interfaccia.png"
+          class="interfaccia"
+        />
+      </div>
+      <div class="column-2">
+        <div class="spazio">
+          <div class="div-7">
+            <div class="titolo">
+              Bilancia
+              <br />
+              Libre
+              <br />
+            </div>
+            <div class="testo">
+              Una collaborazione iconica ed un obiettivo unico: la trasparenza
+              di Avocartel e la tecnologia di RIP ti accompagneranno verso la
+              consapevolezza indiscussa.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="definizione">
+  <h2 class="title">Libre</h2>
+  <p class="description">s.m. [dal lat. liber -ĕra -ĕrum]. </p>
+  <p class="description">– 1. a. Una bilancia che non si limita a misurare </p>
+  <p class="description"> un carico di frutta, ma svela il contrappeso etico ed ecologico </p>
+  <p class="description"> di ogni avocado, rivelando il vero prezzo di ogni boccone [...]. </p>
+  <img loading="lazy" src="images/BILANCIA-22dic2.png"class="bilancia-foto" />
+</div>
+
+<!--introduzione-->
+<div class="valori">
+  <img 
+    loading="lazy"
+    src="images/sfondo.jpg"
+    class="sfondo"
+    />
+  </div> 
+
+<div class="funzionamento">
+  La realtà spesso è diversa dalle apparenze, ma non con Libre.
+  Ciò che vedi è ciò che pesi, senza nessuna interpretazione personale: quattro lancette e quattro numeri che indicano la realtà dei fatti.
+</div>
+
+<!--banner-->
+<div class="gif_2">
+  <img src="images/banner_2.gif">
+</div>
+
+<!--footer-->
+<div class="footer">
+  <div class="cookies"> <a href="cookie_policy.html"> COOKIES </a> </div>
+  <div class="privacy_policy"> <a href="privacy_policy.html"> PRIVACY POLICY </a> </div>
+  <div class="condizioni"> <a href="condizioni.html"> CONDIZIONI D’USO</a> 
+    <nav class="social">
+      <ul>
+          <li> <a href="..." target="_blank"> <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/ee1e235ae5c2a8648b3910e360681243d2f19dd061e0e612a73fd19f1b8e79a9?" alt="tiktok" height="40px" width="40px"> </a> </li> 
+          <li> <a href="https://www.instagram.com/avocartel_shop/" target="_blank"> <img loading="lazy" src="https://cdn.builder.io/api/v1/image/assets/TEMP/9842b4f35005d088ef3d15859f820a844454bc150fb4d453806addb6a13718e9?" alt="instagram"  height="40px" width="40px"> </a> </li>
+      </ul> 
+  </nav>
+  </div>
+
+</div>      
+
+</body>
+
+<html>
